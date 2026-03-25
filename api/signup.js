@@ -11,10 +11,7 @@ async function connectToDatabase() {
   if (!uri) {
     throw new Error('Please define the MONGODB_URI environment variable');
   }
-  const client = await MongoClient.connect(uri, {
-    useNewUrlParser: true,
-    useUnifiedTopology: true,
-  });
+  const client = await MongoClient.connect(uri);
   cachedClient = client;
   return client;
 }

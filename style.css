@@ -250,6 +250,110 @@ body {
     100% { transform: translateY(0px); }
 }
 
+/* Page Headers */
+.page-header {
+    padding: 12rem 5% 4rem 5%;
+    text-align: center;
+    background: linear-gradient(180deg, rgba(11, 12, 16, 0.9), var(--primary-color));
+}
+.page-header h1 {
+    font-family: var(--font-heading);
+    font-size: 4rem;
+    color: var(--accent-color);
+    margin-bottom: 1rem;
+}
+.page-header p {
+    color: var(--text-muted);
+    font-size: 1.1rem;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+/* Product Grid */
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 3rem;
+    padding: 4rem 5% 8rem 5%;
+}
+.product-card {
+    background: #111218;
+    border: 1px solid rgba(255,255,255,0.05);
+    border-radius: 4px;
+    padding: 2rem;
+    text-align: center;
+    transition: var(--transition);
+}
+.product-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.6);
+    border-color: rgba(212, 175, 55, 0.2);
+}
+.product-card img {
+    width: 100%;
+    height: 300px;
+    object-fit: contain;
+    margin-bottom: 2rem;
+    filter: drop-shadow(0 10px 15px rgba(0,0,0,0.5));
+}
+.product-info h3 {
+    font-family: var(--font-heading);
+    font-size: 1.4rem;
+    margin-bottom: 0.5rem;
+}
+.product-info p {
+    color: var(--accent-color);
+    margin-bottom: 1.5rem;
+    font-weight: 500;
+}
+.btn-add {
+    background: transparent;
+    color: var(--text-color);
+    border: 1px solid rgba(255,255,255,0.2);
+    padding: 0.8rem 2rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: var(--transition);
+}
+.btn-add:hover {
+    background: var(--accent-color);
+    color: var(--primary-color);
+    border-color: var(--accent-color);
+}
+
+/* Heritage Layout */
+.heritage-split {
+    display: flex;
+    align-items: center;
+    min-height: 100vh;
+    padding: 8rem 5% 0 5%;
+    gap: 5rem;
+}
+.heritage-text {
+    flex: 1;
+}
+.heritage-text h2 {
+    font-family: var(--font-heading);
+    font-size: 4.5rem;
+    color: var(--accent-color);
+    line-height: 1.1;
+    margin-bottom: 2rem;
+}
+.heritage-text p {
+    color: var(--text-muted);
+    font-size: 1.2rem;
+    line-height: 1.8;
+}
+.heritage-image {
+    flex: 1;
+}
+.heritage-image img {
+    width: 100%;
+    border-radius: 4px;
+    box-shadow: 0 30px 60px rgba(0,0,0,0.8);
+}
+
 /* Responsive */
 @media screen and (max-width: 968px) {
     .nav-links, .nav-auth {
